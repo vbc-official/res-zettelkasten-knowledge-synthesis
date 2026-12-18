@@ -1,0 +1,17 @@
+{
+  "name": "res-zettelkasten-knowledge-synthesis",
+  "displayName": "Connecting Atomic Notes into Evergreen Knowledge Graphs (Kết nối ghi chú nguyên tử thành đồ thị tri thức Zettelkasten)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-zettelkasten-knowledge-synthesis",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Connecting Atomic Notes into Evergreen Knowledge Graphs | Kết nối ghi chú nguyên tử thành đồ thị tri thức Zettelkasten - Biến các đoạn trích đọc rời rạc thành ghi chú Zettelkasten",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-zettelkasten-knowledge-synthesis (Kết nối ghi chú nguyên tử thành đồ thị tri thức Zettelkasten) to my current task",
+    "Validate inputs and checklist for res-zettelkasten-knowledge-synthesis"
+  ]
+}
